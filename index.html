@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Skills Formatter</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<div class="skills-container">
+
+    <div class="skills-content">
+
+        <h1>Employee Skills Formatter</h1>
+
+        <button id="show-btn">
+            Show Skills
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+
+</div>
+
+<script>
+    const skills = [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React"
+];
+
+const showBtn = document.querySelector("#show-btn");
+const result = document.querySelector("#result");
+  
+
+showBtn.addEventListener("click",()=>{
+    const allskill = skills.join(" | ");
+    result.textContent = allskill;
+})
+
+
+</script>
+
+</body>
+</html>
